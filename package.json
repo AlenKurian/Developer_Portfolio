@@ -1,0 +1,16 @@
+{
+  "name": "alen-kurian-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website for Alen Kurian Joseph - Full-Stack Developer",
+  "scripts": {
+    "dev": "npx serve -l 3000 Portfolio",
+    "start": "npx serve -l 3000 Portfolio"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "full-stack"
+  ],
+  "author": "Alen Kurian Joseph",
+  "license": "ISC"
+}
