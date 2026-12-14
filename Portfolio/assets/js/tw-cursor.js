@@ -1,4 +1,12 @@
-if ($("body").not(".is-mobile").hasClass("tw-magic-cursor")) {
+var isDesktopPointer =
+  window.matchMedia &&
+  window.matchMedia("(hover: hover) and (pointer: fine)").matches &&
+  $(window).width() > 991;
+
+if (
+  isDesktopPointer &&
+  $("body").not(".is-mobile").hasClass("tw-magic-cursor")
+) {
   $(".tw-magnetic-item").wrap('<div class="tw-magnetic-wrap"></div>');
 
   if ($("a.tw-magnetic-item").length) {
